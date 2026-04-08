@@ -1,0 +1,169 @@
+duvvuru@Ubuntu22: $ sudo apt update
+[sudo] password for duvvuru:
+duvvuru is not in the sudoers file. This incident will be reported.
+duvvuru@Ubuntu22: $ su
+Password:
+root@ubuntu22:/home/duvvuru# sudo usermod -aG sudo duvvuru
+root@ubuntu22:/home/duvvuru# su duvvuru
+To run a command as administrator (user "root"), use "sudo <command>".
+See "man sudo_root" for details.
+duvvuru@Ubuntu22: $ sudo apt update
+[sudo] password for duvvuru:
+Hit:1 http://security.ubuntu.com/ubuntu jammy-security InRelease
+Hit:2 http://in.archive.ubuntu.com/ubuntu jammy InRelease
+Hit:3 http://in.archive.ubuntu.com/ubuntu jammy-updates InRelease
+Hit:4 http://in.archive.ubuntu.com/ubuntu jammy-backports InRelease
+Reading package lists... Done
+Building dependency tree... Done
+Reading state information... Done
+354 packages can be upgraded. Run 'apt list --upgradable' to see them.
+duvvuru@Ubuntu22: $ sudo apt install software-properties-common
+Reading package lists... Done
+Building dependency tree... Done
+Reading state information... Done
+software-properties-common is already the newest version (0.99.22.9).
+software-properties-common set to manually installed.
+upgraded, 0 newly installed, 0 to remove and 354 not upgraded.
+duvvuru@Ubuntu22: $ sudo add-apt-repository --yes --update ppa:ansible/ansible
+Repository: 'deb https://ppa.launchpadcontent.net/ansible/ansible/ubuntu/ jammy
+Description:
+main'
+Ansible is a radically simple IT automation platform that makes your applications and systems easier to deploy. Avoid writing
+s or custom code to deploy and update your applications- automate in a language that approaches plain English, using SSH,
+ents to install on remote systems.
+http://ansible.com/
+If you face any issues while installing Ansible PPA, file an issue
+https://github.com/ansible-community/ppa/issues
+More info: https://launchpad.net/-ansible/+archive/ubuntu/ansible Adding repository.
+here:
+Adding deb entry to /etc/apt/sources.list.d/ansible-ubuntu-ansible-jammy.list
+Adding disabled deb-src entry to /etc/apt/sources.list.d/ansible-ubuntu-ansible-jammy.list Adding key to /etc/apt/trusted.gpg.d/ansible-ubuntu-ansible.gpg with fingerprint 6125E2A8C77F2818FB7BD15B93C4A3FD7BB9C367
+Hit:1 http://security.ubuntu.com/ubuntu jammy-security InRelease
+Hit:2 http://in.archive.ubuntu.com/ubuntu jammy InRelease
+Hit:3 http://in.archive.ubuntu.com/ubuntu jammy-updates InRelease
+Adding repository.
+Adding deb entry to /etc/apt/sources.list.d/ansible-ubuntu-ansible-jammy.list
+Adding disabled deb-src entry to /etc/apt/sources.list.d/ansible-ubuntu-ansiblejammy.list
+Adding key to /etc/apt/trusted.gpg.d/ansible-ubuntu-ansible.gpg with fingerprint
+6125E2A8C77F2818FB7BD15B93C4A3FD7BB9C367
+Hit:1 http://security.ubuntu.com/ubuntu jammy-security InRelease
+Hit:2 http://in.archive.ubuntu.com/ubuntu jammy InRelease
+Hit:3 http://in.archive.ubuntu.com/ubuntu jammy-updates InRelease
+Hit:4 http://in.archive.ubuntu.com/ubuntu jammy-backports InRelease
+Get:5 https://ppa.launchpadcontent.net/ansible/ansible/ubuntu jammy InRelease [1
+8.0 kB]
+Get:6 https://ppa.launchpadcontent.net/ansible/ansible/ubuntu jammy/main i386 Pa
+ckages [1,124 B]
+Get:7 https://ppa.launchpadcontent.net/ansible/ansible/ubuntu jammy/main amd64 P
+ackages [1,124 B]
+Get:8 https://ppa.launchpadcontent.net/ansible/ansible/ubuntu jammy/main Transla
+tion-en [752 B]
+Fetched 21.0 kB in 2s (9,341 B/s)
+Reading package lists... Done
+duvvuru@Ubuntu22: $ sudo apt install
+Reading package lists... Done
+Building dependency tree... 50%
+Building dependency tree... Done
+Reading state information... Done
+duvvuru@Ubuntu22: $ sudo apt install ansible
+Reading package lists... Done
+Building dependency tree... Done
+Reading state information... Done
+The following additional packages will be installed:
+ansible-core python-babel-localedata python3-babel python3-jinja2 python3-jmespath python3-kerberos python3-ntlm-auth
+python3-packaging python3-requests-kerberos python3-requests-ntlm python3-resolvelib python3-winrm python3-xmltodict
+Suggested packages:
+python-jinja2-doc
+The following NEW packages will be installed:
+sshpass
+ansible ansible-core python-babel-localedata python3-babel python3-jinja2 python3-jmespath python3-kerberos python3-ntlm-auth
+python3-packaging python3-requests-kerberos python3-requests-ntlm python3-resolvelib python3-winrm python3-xmltodict sshpass
+upgraded, 15 newly installed, 0 to remove and 354 not upgraded.
+Need to get 24.2 MB of archives.
+After this operation, 240 MB of additional disk space will be used.
+Do you want to continue? [Y/n] y
+Get:1 http://in.archive.ubuntu.com/ubuntu jammy/main amd64 python-babel-localedata all 2.8.0+dfsg.1-7 [4,982 kB]
+Get:2 https://ppa. launchpadcontent.net/ansible/ansible/ubuntu jammy/main amd64 ansible-core all 2.17.14-1ppa~jammy [1,017
+Get:3 http://in.archive.ubuntu.com/ubuntu jammy/main amd64 python3-babel all 2.8.0+dfsg.1-7 [85.1 kB]
+Get:4 https://ppa.launchpadcontent.net/ansible/ansible/ubuntu jammy/main amd64 ansible all 10.7.0-1ppa-jammy [17.9 MB]
+Get:5 http://in.archive.ubuntu.com/ubuntu jammy-updates/main amd64 python3-jinja2 all 3.0.3-1ubuntu0.4 [108 kB]
+Get:6 http://in.archive.ubuntu.com/ubuntu
+Get:7 http://in.archive.ubuntu.com/ubuntu
+Get:8 http://in.archive.ubuntu.com/ubuntu
+Get:9 http://in.archive.ubuntu.com/ubuntu
+Get:10 http://in.archive.ubuntu.com/ubuntu
+Get:11 http://in.archive.ubuntu.com/ubuntu
+Get:12 http://in.archive.ubuntu.com/ubuntu
+Get:13 http://in.archive.ubuntu.com/ubuntu
+Get:14 http://in.archive.ubuntu.com/ubuntu
+jammy/main amd64 python3-packaging all 21.3-1 [30.7 kB]
+jammy/universe amd64 python3-resolvelib all 0.8.1-1 [23.6 kB]
+jammy/main amd64 python3-jmespath all 0.10.0-1 [21.7 kB]
+jammy/universe amd64 python3-kerberos amd64 1.1.14-3.1build5 [23.0 kB]
+jammy/universe amd64 python3-ntlm-auth all 1.4.0-1 [20.4 kB]
+jammy/universe
+jammy/universe
+jammy/universe
+jammy/universe
+amd64 python3-requests-kerberos all 0.12.0-2 [11.9 kB]
+amd64 python3-requests-ntlm all 1.1.0-1.1 [6,16
+duvvuru@Ubuntu22: $ ansible --version
+ansible [core 2.17.14]
+config file = /etc/ansible/ansible.cfg
+configured module search path = ['/home/duvvuru/.ansible/plugins/modules', '/u
+sr/share/ansible/plugins/modules']
+ansible python module location = /usr/lib/python3/dist-packages/ansible
+ansible collection location = /home/duvvuru/.ansible/collections:/usr/share/an
+sible/collections
+executable location = /usr/bin/ansible
+python version = 3.10.12 (main, Jul 29 2024, 16:56:48) [GCC 11.4.0] (/usr/bin/
+python3)
+jinja version = 3.0.3
+libyaml = True
+
+
+ssh-keygen -t rsa -C "devops default"
+
+
+hostname -I
+
+ls -la .ssh
+
+sudo apt install openssh-server
+
+
+sudo systemctl restart sshd
+
+
+ssh-copy-id -i ~/.ssh/id_rsa.pub "10.0.2.15"
+
+ssh 10.0.2.15
+
+
+sudo nano inventory
+
+edit the file 
+[servers]
+10.0.2.15
+
+
+sudo nano playbook.yaml
+
+edit the file 
+
+---
+- name: Echo
+  hosts: servers
+  connection: local
+  tasks:
+    - name: print debug message
+      debug:
+        msg:hello, world!
+
+
+
+sudo nano playbook.yaml
+ansible all --key-file ~/.ssh/id_rsa -i inventory -m ping
+
+
+ansible-playbook -i inventory playbook.yaml
